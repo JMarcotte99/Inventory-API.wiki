@@ -42,18 +42,6 @@ _Utilisée pour :_
 
 * sécuriser les mots de passe (si ajout futur)
 
-### **python-jose[cryptography]**
-
-_Gère la création et validation des JWT tokens._
-
- _Utilisé pour :_
-
-* tokens internes
-
-* API protégées
-
-* futures intégrations
-
 ## 🍪 Gestion des cookies & sessions
 ### **itsdangerous**
 
