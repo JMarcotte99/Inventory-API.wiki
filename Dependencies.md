@@ -1,119 +1,122 @@
 # 📦 Dependencies
 
-Liste des dépendances utilisées dans le projet Inventory-API
+_Liste des dépendances utilisées dans le projet Inventory-API_
 
 ## 🚀 Backend Core
-**FastAPI**
+### **FastAPI**
 
-Framework web moderne et performant pour créer l’API REST.
-Gère les routes, la validation des données et la documentation interactive (Swagger).
+_Framework web moderne et performant pour créer l’API REST._
+_Gère les routes, la validation des données et la documentation interactive (Swagger)._
 
-**Uvicorn**
+### **Uvicorn**
 
-Serveur ASGI utilisé pour exécuter l’application FastAPI.
-
-Commande typique :
-
-uvicorn app.main:app --reload
+_Serveur ASGI utilisé pour exécuter l’application FastAPI._
 
 ## 🗄️ Base de Données
-**SQLAlchemy**
+### **SQLAlchemy**
 
-ORM permettant de définir les tables sous forme de classes Python et d’interagir avec PostgreSQL sans écrire du SQL brut.
+_ORM permettant de définir les tables sous forme de classes Python et d’interagir avec PostgreSQL sans écrire du SQL brut._
 
-**psycopg2-binary**
+### **psycopg2-binary**
 
-Driver PostgreSQL qui permet à SQLAlchemy de communiquer avec la base de données.
+_Driver PostgreSQL qui permet à SQLAlchemy de communiquer avec la base de données._
 
 ## 🔐 Authentification & Sécurité
-**python-dotenv**
+### **python-dotenv**
 
-Charge automatiquement les variables définies dans un fichier .env.
-Utilisé pour : connexion BD, email SMTP, clés secrètes, configuration Redis.
+_Charge automatiquement les variables définies dans un fichier .env._
 
-**passlib[bcrypt]**
+_Utilisé pour :_
+* connexion BD 
+* email SMTP 
+* clés secrètes
+* configuration Redis.
 
-Bibliothèque de hachage sécurisée.
-Utilisée pour :
+### **passlib[bcrypt]**
 
-hacher les codes temporaires
+_Bibliothèque de hachage sécurisée._
 
-sécuriser les mots de passe (si ajout futur)
+_Utilisée pour :_
 
-**python-jose[cryptography]**
+* hacher les codes temporaires
 
-Gère la création et validation des JWT tokens.
-Même si tu utilises Redis pour les sessions, c’est utile pour :
+* sécuriser les mots de passe (si ajout futur)
 
-tokens internes
+### **python-jose[cryptography]**
 
-API protégées
+_Gère la création et validation des JWT tokens._
 
-futures intégrations
+ _Utilisé pour :_
+
+* tokens internes
+
+* API protégées
+
+* futures intégrations
 
 ## 🍪 Gestion des cookies & sessions
-**itsdangerous**
+### **itsdangerous**
 
-Permet de signer des données (cookies, tokens, liens temporaires).
+_Permet de signer des données (cookies, tokens, liens temporaires)._
 
-Utilisé pour :
+_Utilisé pour :_
 
-sécuriser les cookies
+**sécuriser les cookies**
 
-générer des liens temporaires
+**générer des liens temporaires**
 
-éviter les falsifications de session
+**éviter les falsifications de session**
 
 ## 🔴 Sessions Serveur & Cache
-**redis**
+### **redis**
 
-Client Python pour Redis.
+_Client Python pour Redis._
 
-Utilisé pour :
+_Utilisé pour :_
 
-stocker les sessions utilisateurs
+* stocker les sessions utilisateurs
 
-gérer l’expiration automatique
+* gérer l’expiration automatique
 
-limiter les tentatives de login
+* limiter les tentatives de login
 
-stocker des tokens temporaires
+* stocker des tokens temporaires
 
-gérer les codes de validation email
+* gérer les codes de validation email
 
 ## 📧 Envoi de courriels (OTP / Magic Code)
-**fastapi-mail**
+### **fastapi-mail**
 
-Gestion simple et sécurisée des envois de courriels via SMTP.
+_Gestion simple et sécurisée des envois de courriels via SMTP._
 
-Utilisé pour :
+_Utilisé pour :_
 
-envoyer les codes de connexion
+* envoyer les codes de connexion
 
-notifications système
+* notifications système
 
-confirmations de compte
+* confirmations de compte
 
 ## 🛠️ Gestion des Migrations
-**Alembic**
+### **Alembic**
 
-Outil de migrations de schéma de base de données.
+_Outil de migrations de schéma de base de données._
 
-Utilisé pour :
+_Utilisé pour :_
 
-versionner les tables
+* versionner les tables
 
-ajouter des colonnes
+* ajouter des colonnes
 
-gérer les modifications sans perdre de données
+* gérer les modifications sans perdre de données
 
 ## 📊 Import / Export de Données
-**Pandas**
+### **Pandas**
 
-Utilisé pour :
+_Utilisé pour :_
 
-importer des fichiers CSV / Excel
+* importer des fichiers CSV / Excel
 
-exporter les données d’inventaire
+* exporter les données d’inventaire
 
-analyser des données
+* analyser des données
